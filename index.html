@@ -13,8 +13,8 @@
 <meta property="og:url" content="https://rangsari2027.in/">
 <link rel="canonical" href="https://rangsari2027.in/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F6DCE4">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F6DCE4'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23A8823A'%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4ECE1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F4ECE1'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23A8823A'%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Tiro+Devanagari+Hindi&display=swap">
@@ -22,17 +22,16 @@
 /* Pastel Kailash: one light world, deliberately single-theme. Full-screen scenes in a phone-width column. */
 :root {
   color-scheme: light;
-  --ivory: #FFF8F1;
-  --blush: #F6DCE4;
-  --peach: #FBE3CF;
-  --sky: #D4E1F4;
-  --ink: #4A2232;
-  --muted: #86626F;
-  --gold: #9C7631;
-  --gold-soft: #D8BB7C;
-  --rose: #B9506F;
-  --navy: #3E5C82;
-  --line: rgba(156, 118, 49, 0.38);
+  --ivory: #FFFBF4;
+  --blush: #F3E8DD;
+  --peach: #EEDCC8;
+  --sky: #F6F1E9;
+  --ink: #3E2C26;
+  --muted: #7D6A60;
+  --gold: #9A7A3E;
+  --gold-soft: #CFB27A;
+  --rose: #A3606A;
+  --line: rgba(154, 122, 62, 0.42);
   --script: "Pinyon Script", "Snell Roundhand", cursive;
   --caps: "Cinzel", "Trajan Pro", Georgia, serif;
   --display: "Cormorant Garamond", Garamond, Georgia, serif;
@@ -68,7 +67,7 @@ button, input, textarea { font: inherit; }
 /* Shared type */
 .om { font-family: var(--deva); color: var(--gold); font-size: 1.6rem; line-height: 1; }
 .mantra { font-family: var(--deva); color: var(--gold); font-size: 1.2rem; }
-.title { font-family: var(--script); font-size: clamp(2.6rem, 11vw, 3.3rem); color: var(--ink); line-height: 1.1; }
+.title { font-family: var(--script); font-size: clamp(2.5rem, 10vw, 3.1rem); color: var(--gold); line-height: 1.1; }
 .kicker { font-family: var(--display); font-style: italic; color: var(--muted); font-size: 1.1rem; line-height: 1.4; }
 .caps { font-family: var(--caps); letter-spacing: 0.16em; }
 .hint { font-style: italic; color: var(--muted); font-size: 0.95rem; }
@@ -76,14 +75,14 @@ button, input, textarea { font: inherit; }
 /* Ivory arch plaque */
 .plaque {
   position: relative; width: min(340px, 100%); padding: 3.2rem 1.2rem 1.4rem;
-  background: linear-gradient(180deg, var(--tint, #FFF1F2), rgba(255, 248, 241, 0.97) 40%);
+  background: linear-gradient(180deg, #F8F0E2, rgba(255, 251, 244, 0.97) 38%);
   border: 1px solid var(--line); border-radius: 999px 999px 20px 20px / 150px 150px 20px 20px;
-  box-shadow: 0 22px 50px -26px rgba(74, 34, 50, 0.55); display: grid; gap: 0.45rem; justify-items: center;
+  box-shadow: 0 24px 60px -30px rgba(80, 58, 30, 0.45); display: grid; gap: 0.45rem; justify-items: center;
 }
 .plaque::before { content: ""; position: absolute; inset: 7px; border: 1px solid var(--line); border-radius: inherit; pointer-events: none; }
-.plaque.wide { border-radius: 26px; padding: 1.6rem 1.3rem; background: rgba(255, 248, 241, 0.94); }
+.plaque.wide { border-radius: 26px; padding: 1.6rem 1.3rem; background: rgba(255, 251, 244, 0.95); }
 .plaque.wide::before { border-radius: 20px; }
-.lotus-mark { width: 46px; height: 16px; color: var(--rose); }
+.lotus-mark { width: 46px; height: 16px; color: var(--gold); }
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 44px; padding: 0.55rem 1.15rem;
@@ -91,9 +90,9 @@ button, input, textarea { font: inherit; }
   font-family: var(--caps); font-size: 0.72rem; letter-spacing: 0.12em; text-decoration: none; cursor: pointer; transition: background 0.25s, color 0.25s;
 }
 .btn:hover { background: var(--gold); color: var(--ivory); }
-.btn.dark { background: var(--navy); border-color: #fff; color: #fff; box-shadow: 0 10px 26px -10px rgba(30, 50, 80, 0.6); }
-.btn.dark:hover { background: #2F4A6C; }
-.btn.wine { background: #74182E; border-color: #74182E; color: #fff; }
+.btn.dark { background: linear-gradient(180deg, #B99A5E, #8F6F38); border-color: #E9D8B0; color: #FFFBF4; box-shadow: 0 10px 26px -12px rgba(90, 66, 30, 0.6); }
+.btn.dark:hover { background: #7E5F2E; }
+.btn.wine { background: #7A4E46; border-color: #7A4E46; color: #FFFBF4; }
 .linkbtn { background: none; border: 0; color: var(--gold); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; min-height: 44px; padding: 0 0.5rem; font-family: var(--display); font-size: 1.05rem; }
 .bell { cursor: pointer; }
 .bell:focus-visible { outline: none; }
@@ -109,7 +108,7 @@ button, input, textarea { font: inherit; }
 .heart canvas, .gold canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; transition: opacity 0.8s; }
 canvas.done { opacity: 0; pointer-events: none; }
 .countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.45rem; width: min(330px, 100%); }
-.countdown div { background: rgba(255, 255, 255, 0.85); border: 1px solid var(--line); border-radius: 12px; padding: 0.55rem 0.1rem 0.4rem; }
+.countdown div { background: rgba(255, 251, 244, 0.75); border: 1px solid var(--line); border-radius: 12px; padding: 0.55rem 0.1rem 0.4rem; }
 .countdown b { display: block; font-family: var(--display); font-weight: 600; font-size: 1.8rem; line-height: 1; font-variant-numeric: lining-nums tabular-nums; }
 .countdown small { font-family: var(--caps); font-size: 0.62rem; letter-spacing: 0.12em; color: var(--muted); }
 
@@ -120,7 +119,7 @@ canvas.done { opacity: 0; pointer-events: none; }
 
 /* Ceremony screens */
 .emblem { position: absolute; left: 50%; top: -42px; transform: translateX(-50%); width: 84px; height: 84px; border-radius: 50%; background: var(--ivory); border: 1px solid var(--line); display: grid; place-items: center; box-shadow: 0 8px 20px -10px rgba(74, 34, 50, 0.45); }
-.emblem svg { width: 60px; height: 60px; }
+.emblem svg { width: 54px; height: 54px; }
 .plaque h3 { font-family: var(--caps); font-weight: 600; font-size: 1.7rem; letter-spacing: 0.14em; }
 .when { font-family: var(--display); font-size: 1.15rem; line-height: 1.35; }
 .when b { display: block; font-weight: 600; font-size: 1.3rem; color: var(--rose); }
@@ -159,7 +158,7 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
 .hashtag { font-family: var(--display); font-weight: 600; font-style: italic; font-size: 1.5rem; color: var(--rose); }
 
 /* Opening (cover, then hold to pour) */
-.opening { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: #EDEFF8; transition: opacity 1s ease, visibility 1s; }
+.opening { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: #F6F0E6; transition: opacity 1s ease, visibility 1s; }
 .opening.gone { opacity: 0; visibility: hidden; }
 .opening .frame { position: relative; width: min(100vw, 480px); height: 100%; overflow: hidden; }
 .stage { position: absolute; inset: 0; transition: opacity 0.8s; }
@@ -172,9 +171,9 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
 .cover-card .names { font-family: var(--script); font-size: 3rem; line-height: 1.05; color: var(--ink); }
 .cover-card .names span { display: block; font-family: var(--display); font-style: italic; font-size: 1.3rem; color: var(--gold); }
 .hold { position: relative; overflow: hidden; min-width: 230px; touch-action: none; user-select: none; -webkit-user-select: none; }
-.hold::before { content: ""; position: absolute; inset: 0; width: calc(var(--p, 0) * 100%); background: linear-gradient(90deg, #8EC5E8, #CFE8F6); opacity: 0.55; }
+.hold::before { content: ""; position: absolute; inset: 0; width: calc(var(--p, 0) * 100%); background: linear-gradient(90deg, #F3E3BE, #FFF6E2); opacity: 0.5; }
 .hold span { position: relative; }
-.blessing { font-family: var(--display); font-style: italic; font-size: 1.15rem; line-height: 1.45; max-width: 30ch; background: rgba(255, 248, 241, 0.9); border: 1px solid var(--line); border-radius: 16px; padding: 0.8rem 1rem; }
+.blessing { font-family: var(--display); font-style: italic; font-size: 1.15rem; line-height: 1.45; max-width: 30ch; background: rgba(255, 251, 244, 0.92); border: 1px solid var(--line); border-radius: 16px; padding: 0.8rem 1rem; }
 .skip { position: absolute; top: 0.6rem; right: 0.6rem; z-index: 3; }
 .stream { opacity: 0; transition: opacity 0.3s; }
 .pouring .stream { opacity: 1; }
@@ -193,8 +192,8 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
 .flicker { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 1.2s ease-in-out infinite alternate; }
 @keyframes flick { from { transform: scale(1, 1); } to { transform: scale(0.92, 1.1); } }
 .petals { position: fixed; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
-.petals i { position: absolute; top: -20px; width: 11px; height: 8px; border-radius: 70% 0 70% 0; opacity: 0; animation: fall linear infinite; }
-@keyframes fall { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 8% { opacity: 0.9; } 100% { transform: translate(80px, 110vh) rotate(360deg); opacity: 0.3; } }
+.petals i { position: absolute; top: -20px; width: 9px; height: 6px; border-radius: 70% 0 70% 0; opacity: 0; animation: fall linear infinite; }
+@keyframes fall { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 8% { opacity: 0.55; } 100% { transform: translate(80px, 110vh) rotate(360deg); opacity: 0.15; } }
 .toast { position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 1rem); z-index: 60; background: var(--ink); color: var(--ivory); padding: 0.6rem 1.2rem; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity 0.3s, transform 0.3s; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 @media (prefers-reduced-motion: reduce) {
@@ -392,11 +391,11 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
   }
   const bez = (p0, p1, p2, p3, t) => { const u = 1 - t; return [u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0], u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1]]; };
   const SKIES = {
-    dawn:   [[0, "#C9D6F1"], [0.42, "#EBD6EC"], [0.7, "#F8DCDC"], [1, "#FCE7CF"]],
-    day:    [[0, "#BFD7F2"], [0.5, "#DDE6F6"], [0.8, "#F5E6EC"], [1, "#FBEFE2"]],
-    sunset: [[0, "#E9C7DE"], [0.4, "#F6CFCB"], [0.7, "#FCD9B8"], [1, "#FBE6C9"]],
-    dusk:   [[0, "#BFB6E3"], [0.45, "#DCC3E6"], [0.75, "#F3CFD9"], [1, "#FAE0D2"]],
-    cream:  [[0, "#FBF1E6"], [0.6, "#F8E8DC"], [1, "#F6E2D9"]]
+    dawn:   [[0, "#F3EEE6"], [0.45, "#F1E6DA"], [0.75, "#EFDDCB"], [1, "#F6EBDD"]],
+    day:    [[0, "#EEEBE5"], [0.5, "#F1EAE0"], [0.8, "#F2E5D8"], [1, "#F8EFE3"]],
+    sunset: [[0, "#F0E2D7"], [0.4, "#EDD4C6"], [0.7, "#EED3BA"], [1, "#F6E5D1"]],
+    dusk:   [[0, "#E6DFD8"], [0.45, "#E8D9D0"], [0.75, "#EBD4C8"], [1, "#F3E3D6"]],
+    cream:  [[0, "#FBF6EE"], [0.6, "#F7EEE3"], [1, "#F3E6D8"]]
   };
 
   /* Snowy Kailash range */
@@ -410,17 +409,17 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
       const c = S("g", { opacity: 0.65, transform: `translate(${x} ${y}) scale(${s})` }, g);
       [[-40, 6, 34, 14], [0, 0, 44, 18], [38, 8, 32, 12], [8, 12, 60, 12]].forEach(([dx, dy, rx, ry]) => S("ellipse", { cx: dx, cy: dy, rx, ry, fill: "#FFFFFF" }, c));
     });
-    S("path", { d: "M0 470 L60 405 L110 432 L170 362 L222 412 L262 384 L300 340 L340 384 L382 404 L430 352 L490 420 L545 380 L600 430 V600 H0 Z", fill: "#CEC6EA" }, g);
+    S("path", { d: "M0 470 L60 405 L110 432 L170 362 L222 412 L262 384 L300 340 L340 384 L382 404 L430 352 L490 420 L545 380 L600 430 V600 H0 Z", fill: "#DDD2C4" }, g);
     [[60, 405], [170, 362], [430, 352], [545, 380]].forEach(([x, y]) => S("path", { d: `M${x - 14} ${y + 16} L${x} ${y} L${x + 16} ${y + 18} L${x + 6} ${y + 14} L${x - 2} ${y + 20} Z`, fill: "#FFFFFF", opacity: 0.9 }, g));
-    S("path", { d: "M140 560 L232 330 C262 258 338 258 368 330 L460 560 Z", fill: grad(defs, [[0, "#FFFFFF"], [1, "#E4DDF3"]]) }, g);
-    S("path", { d: "M300 276 C334 274 352 300 368 330 L460 560 L318 560 Z", fill: "#D3CBEB", opacity: 0.85 }, g);
+    S("path", { d: "M140 560 L232 330 C262 258 338 258 368 330 L460 560 Z", fill: grad(defs, [[0, "#FFFFFF"], [1, "#E9E0D3"]]) }, g);
+    S("path", { d: "M300 276 C334 274 352 300 368 330 L460 560 L318 560 Z", fill: "#DCD0C0", opacity: 0.85 }, g);
     [[330, 2], [362, 1.6], [398, 1.4], [436, 1.2]].forEach(([y, w]) => S("path", { d: `M${300 - (y - 250) * 0.62} ${y} Q300 ${y - 10} ${300 + (y - 250) * 0.62} ${y}`, stroke: "#FFFFFF", "stroke-width": w * 2, fill: "none", opacity: 0.9 }, g));
-    S("path", { d: "M-30 640 L70 470 L130 520 L190 446 L270 620 Z", fill: "#EBCFDD" }, g);
-    S("path", { d: "M630 640 L530 470 L470 520 L410 446 L330 620 Z", fill: "#EBCFDD" }, g);
+    S("path", { d: "M-30 640 L70 470 L130 520 L190 446 L270 620 Z", fill: "#E8DACC" }, g);
+    S("path", { d: "M630 640 L530 470 L470 520 L410 446 L330 620 Z", fill: "#E8DACC" }, g);
     [[70, 470], [190, 446], [530, 470], [410, 446]].forEach(([x, y]) => S("path", { d: `M${x - 18} ${y + 22} L${x} ${y} L${x + 18} ${y + 22} L${x + 4} ${y + 16} L${x - 6} ${y + 24} Z`, fill: "#FFFFFF" }, g));
     S("rect", { y: 500, width: 600, height: 110, fill: grad(defs, [[0, "#FFFFFF", 0], [0.5, "#FFFFFF", 0.7], [1, "#FFFFFF", 0]]) }, g);
-    S("path", { d: "M0 590 C150 555 250 585 330 572 C420 558 520 582 600 566 V700 H0 Z", fill: grad(defs, [[0, "#FFFFFF"], [1, "#F2EAF6"]]) }, g);
-    S("path", { d: "M0 640 C180 615 300 650 600 620 V700 H0 Z", fill: "#FBF4FA" }, g);
+    S("path", { d: "M0 590 C150 555 250 585 330 572 C420 558 520 582 600 566 V700 H0 Z", fill: grad(defs, [[0, "#FFFFFF"], [1, "#F1EBE2"]]) }, g);
+    S("path", { d: "M0 640 C180 615 300 650 600 620 V700 H0 Z", fill: "#FAF6F0" }, g);
     for (let i = 0; i < 36; i++) S("circle", { cx: r() * 600, cy: r() * 520, r: 0.8 + r() * 1.4, fill: "#FFFFFF", opacity: 0.5 + r() * 0.5, class: i % 4 ? "" : "twinkle" }, g);
     return { defs, g };
   }
@@ -435,11 +434,11 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
       S("path", { d: "M-12 380 L12 380 L-12 408 L12 408 Z", fill: "#C9A24A" }, t);
     };
     tri(118); tri(482);
-    const stone = grad(defs, [[0, "#C7CBE2"], [1, "#9EA3C3"]]);
+    const stone = grad(defs, [[0, "#D6CEC2"], [1, "#A99D8D"]]);
     S("path", { d: "M246 632 C246 622 354 622 354 632 L348 650 C348 660 252 660 252 650 Z", fill: stone }, g);
     S("path", { d: "M350 632 L378 628 C384 628 384 638 378 639 L348 644 Z", fill: stone }, g);
-    S("ellipse", { cx: 300, cy: 630, rx: 54, ry: 9, fill: "#D6D9EC" }, g);
-    S("path", { d: "M278 630 V596 C278 570 322 570 322 596 V630 Z", fill: grad(defs, [[0, "#E2E4F1"], [1, "#AEB3CF"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 }) }, g);
+    S("ellipse", { cx: 300, cy: 630, rx: 54, ry: 9, fill: "#E3DBCF" }, g);
+    S("path", { d: "M278 630 V596 C278 570 322 570 322 596 V630 Z", fill: grad(defs, [[0, "#E9E3D9"], [1, "#B3A797"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 }) }, g);
     [592, 598, 604].forEach(y => S("path", { d: `M283 ${y} Q300 ${y - 2} 317 ${y}`, stroke: "#FFFFFF", "stroke-width": 1.8, fill: "none" }, g));
     S("circle", { cx: 300, cy: 598, r: 2.4, fill: "#C8102E" }, g);
     [[230, 662], [370, 662], [200, 676], [400, 676]].forEach(([x, y], i) => {
@@ -448,16 +447,16 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
       const f = S("g", { class: "flicker" }, g);
       S("path", { d: `M${x} ${y - 14} Q${x + 4} ${y - 5} ${x} ${y - 1} Q${x - 4} ${y - 5} ${x} ${y - 14} Z`, fill: "#FFC55A" }, f);
     });
-    for (let k = 0; k < 10; k++) { const x = 250 + k * 11, y = 668 + (k % 2) * 4; S("ellipse", { cx: x, cy: y, rx: 4, ry: 2.4, fill: k % 2 ? "#F2A1B9" : "#F7C3D1", transform: `rotate(${k * 30} ${x} ${y})` }, g); }
+    for (let k = 0; k < 10; k++) { const x = 250 + k * 11, y = 668 + (k % 2) * 4; S("ellipse", { cx: x, cy: y, rx: 4, ry: 2.4, fill: k % 2 ? "#D8ACAE" : "#ECD3CD", transform: `rotate(${k * 30} ${x} ${y})` }, g); }
   }
 
   /* Cherry blossom branch with hanging bells */
-  const PINKS = ["#F5B3C6", "#F8C6D4", "#F2A1B9", "#FBD5DF"];
+  const PINKS = ["#E7C9C3", "#F1DDD6", "#D8ACAE", "#F6E9E2"];
   function flower(g, x, y, s, r) {
     const f = S("g", { transform: `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(r() * 72).toFixed(0)}) scale(${s.toFixed(2)})` }, g);
     const c = PINKS[r() * 4 | 0];
     for (let k = 0; k < 5; k++) S("ellipse", { cx: 0, cy: -5.2, rx: 3.6, ry: 5, fill: c, transform: `rotate(${k * 72})` }, f);
-    S("circle", { r: 2.4, fill: "#FCE6EC" }, f); S("circle", { r: 1, fill: "#C2577A" }, f);
+    S("circle", { r: 2.4, fill: "#FBF3EC" }, f); S("circle", { r: 1, fill: "#B08A4A" }, f);
   }
   function bell(parent, defs, x, y, len, scale, note, delay) {
     const brass = grad(defs, [[0, "#F3D98F"], [0.5, "#C99A45"], [1, "#8C6526"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 });
@@ -477,10 +476,10 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
     const m = side === "left" ? x => x : x => 600 - x;
     const P = [[-10, 40], [90, 20], [170, 90], [270, 60]].map(([x, y]) => [m(x), y]);
     const g = S("g", {}, svg);
-    for (let i = 0; i < 6; i++) { const a = bez(...P, i / 6), b = bez(...P, (i + 1) / 6); S("path", { d: `M${a[0]} ${a[1]} L${b[0]} ${b[1]}`, stroke: "#6E4A44", "stroke-width": 8 - i, "stroke-linecap": "round" }, g); }
+    for (let i = 0; i < 6; i++) { const a = bez(...P, i / 6), b = bez(...P, (i + 1) / 6); S("path", { d: `M${a[0]} ${a[1]} L${b[0]} ${b[1]}`, stroke: "#7A6352", "stroke-width": 8 - i, "stroke-linecap": "round" }, g); }
     [[0.25, -30, -24], [0.45, 26, 34], [0.62, -18, -36], [0.8, 30, 28], [0.92, 18, -20]].forEach(([t, dx, dy]) => {
       const [x, y] = bez(...P, t), ex = x + (side === "left" ? dx : -dx) * 1.4, ey = y + dy;
-      S("path", { d: `M${x} ${y} Q${(x + ex) / 2} ${Math.min(y, ey) - 6} ${ex} ${ey}`, stroke: "#6E4A44", "stroke-width": 2.6, fill: "none", "stroke-linecap": "round" }, g);
+      S("path", { d: `M${x} ${y} Q${(x + ex) / 2} ${Math.min(y, ey) - 6} ${ex} ${ey}`, stroke: "#7A6352", "stroke-width": 2.6, fill: "none", "stroke-linecap": "round" }, g);
       for (let k = 0; k < 7; k++) flower(g, ex + (r() - 0.5) * 30, ey + (r() - 0.5) * 24, 0.8 + r() * 0.6, r);
     });
     for (let k = 0; k < 26; k++) { const [x, y] = bez(...P, 0.1 + r() * 0.9); flower(g, x + (r() - 0.5) * 26, y + (r() - 0.5) * 24, 0.7 + r() * 0.7, r); }
@@ -495,10 +494,10 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
   function urn(svg, defs, cx, base, s) {
     const g = S("g", { transform: `translate(${cx} ${base}) scale(${s})` }, svg);
     const brass = grad(defs, [[0, "#F0D48A"], [0.5, "#C2923F"], [1, "#8C6526"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 });
-    [[-34, -86, -40], [34, -86, 40], [-14, -98, -12], [14, -98, 12]].forEach(([x, y, rot]) => S("ellipse", { cx: x, cy: y, rx: 20, ry: 9, fill: "#8DBB98", transform: `rotate(${rot} ${x} ${y})` }, g));
+    [[-34, -86, -40], [34, -86, 40], [-14, -98, -12], [14, -98, 12]].forEach(([x, y, rot]) => S("ellipse", { cx: x, cy: y, rx: 20, ry: 9, fill: "#A9B79A", transform: `rotate(${rot} ${x} ${y})` }, g));
     [[-22, -104, 0.8], [22, -104, 0.8], [0, -116, 1]].forEach(([x, y, sc]) => {
       const l = S("g", { transform: `translate(${x} ${y}) scale(${sc})` }, g);
-      [-60, -30, 0, 30, 60].forEach(a => S("ellipse", { cx: 0, cy: -12, rx: 7, ry: 15, fill: a === 0 ? "#F2A1B9" : "#F7C3D1", transform: `rotate(${a})` }, l));
+      [-60, -30, 0, 30, 60].forEach(a => S("ellipse", { cx: 0, cy: -12, rx: 7, ry: 15, fill: a === 0 ? "#D8ACAE" : "#ECD3CD", transform: `rotate(${a})` }, l));
       S("circle", { cy: -2, r: 4, fill: "#F3D27A" }, l);
     });
     S("path", { d: "M-44 -80 H44 L38 -68 C52 -50 46 -14 20 -4 L26 0 H-26 L-20 -4 C-46 -14 -52 -50 -38 -68 Z", fill: brass, stroke: "#8C6526", "stroke-width": 1 }, g);
@@ -510,21 +509,21 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
   /* Sunset lake with floating diyas */
   function lake(svg, r) {
     const defs = S("defs", {}, svg);
-    S("rect", { width: 600, height: 900, fill: grad(defs, [[0, "#F2C9DA"], [0.45, "#FBD3C6"], [0.62, "#FCE0C4"], [1, "#E7D6EE"]]) }, svg);
+    S("rect", { width: 600, height: 900, fill: grad(defs, [[0, "#F1E2D6"], [0.45, "#EFD3C2"], [0.62, "#F3DFC7"], [1, "#E8DFD6"]]) }, svg);
     S("circle", { cx: 300, cy: 560, r: 210, fill: grad(defs, [[0, "#FFF0CF", 0.9], [1, "#FFF0CF", 0]], true) }, svg);
     S("circle", { cx: 300, cy: 575, r: 46, fill: "#FFEFC9" }, svg);
     S("path", { d: "M470 230 a34 34 0 1 0 27 56 a27 27 0 1 1 -27 -56 Z", fill: "#FFF7E8", opacity: 0.9 }, svg);
-    S("path", { d: "M0 600 L70 540 L130 566 L200 510 L260 556 L320 520 L380 560 L450 505 L520 552 L600 520 V640 H0 Z", fill: "#D7C8E6" }, svg);
-    S("path", { d: "M0 620 L90 580 L170 604 L250 570 L340 606 L430 574 L520 600 L600 584 V650 H0 Z", fill: "#F1E8F5" }, svg);
+    S("path", { d: "M0 600 L70 540 L130 566 L200 510 L260 556 L320 520 L380 560 L450 505 L520 552 L600 520 V640 H0 Z", fill: "#D8CABA" }, svg);
+    S("path", { d: "M0 620 L90 580 L170 604 L250 570 L340 606 L430 574 L520 600 L600 584 V650 H0 Z", fill: "#EFE7DD" }, svg);
     const t = S("g", { transform: "translate(470 610)" }, svg);
-    S("rect", { x: -16, y: -26, width: 32, height: 26, fill: "#C9B6D9" }, t);
-    S("path", { d: "M-12 -26 Q0 -70 12 -26 Z", fill: "#C9B6D9" }, t);
+    S("rect", { x: -16, y: -26, width: 32, height: 26, fill: "#CDBCA8" }, t);
+    S("path", { d: "M-12 -26 Q0 -70 12 -26 Z", fill: "#CDBCA8" }, t);
     S("circle", { cy: -72, r: 3, fill: "#C9A24A" }, t);
-    S("rect", { y: 640, width: 600, height: 260, fill: grad(defs, [[0, "#E9D3E8"], [1, "#C9D5EE"]]) }, svg);
+    S("rect", { y: 640, width: 600, height: 260, fill: grad(defs, [[0, "#EADFD3"], [1, "#DCD4CA"]]) }, svg);
     for (let i = 0; i < 14; i++) S("rect", { x: 240 + r() * 120 - i * 2, y: 650 + i * 12, width: 40 + r() * 60, height: 2, fill: "#FFF0CF", opacity: 0.55 - i * 0.03 }, svg);
     [[90, 760], [210, 820], [400, 790], [520, 840], [140, 860], [330, 710], [480, 730], [60, 700]].forEach(([x, y], i) => {
       const s = 0.7 + (y - 690) / 300;
-      S("ellipse", { cx: x, cy: y + 8 * s, rx: 22 * s, ry: 5 * s, fill: "#9DC6A8", opacity: 0.6 }, svg);
+      S("ellipse", { cx: x, cy: y + 8 * s, rx: 22 * s, ry: 5 * s, fill: "#B5C2A6", opacity: 0.6 }, svg);
       S("circle", { cx: x, cy: y - 10 * s, r: 18 * s, fill: "#FFD98A", opacity: 0.3, class: "twinkle", style: `animation-delay:${i * 0.4}s` }, svg);
       S("path", { d: `M${x - 12 * s} ${y} Q${x} ${y + 12 * s} ${x + 12 * s} ${y} Z`, fill: "#B96B4B" }, svg);
       S("path", { d: `M${x} ${y - 18 * s} Q${x + 5 * s} ${y - 6 * s} ${x} ${y - 2 * s} Q${x - 5 * s} ${y - 6 * s} ${x} ${y - 18 * s} Z`, fill: "#FFC55A" }, svg);
@@ -534,21 +533,21 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
   /* Icy cave with Shivling for the pour */
   function cave(svg, r) {
     const defs = S("defs", {}, svg);
-    S("rect", { width: 400, height: 700, fill: grad(defs, [[0, "#F4F6FC"], [0.5, "#F3E9F2"], [1, "#FBF0E6"]]) }, svg);
+    S("rect", { width: 400, height: 700, fill: grad(defs, [[0, "#FAF6EF"], [0.5, "#F4ECE2"], [1, "#F7EEE3"]]) }, svg);
     S("circle", { cx: 200, cy: 360, r: 230, fill: grad(defs, [[0, "#FFF5DE", 0.95], [1, "#FFF5DE", 0]], true) }, svg);
-    S("path", { d: "M0 0 H400 V700 H0 Z M48 700 V330 C48 120 352 120 352 330 V700 Z", fill: grad(defs, [[0, "#FFFFFF"], [1, "#D9DDF0"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 }), "fill-rule": "evenodd" }, svg);
-    for (let i = 0; i < 18; i++) { const a = Math.PI + (i + 0.5) / 18 * Math.PI, x = 200 + Math.cos(a) * 152, y = 330 + Math.sin(a) * 196, h = 14 + r() * 26; S("path", { d: `M${x - 6} ${y} L${x + 6} ${y} L${x} ${y + h} Z`, fill: "#E7EAF7" }, svg); }
+    S("path", { d: "M0 0 H400 V700 H0 Z M48 700 V330 C48 120 352 120 352 330 V700 Z", fill: grad(defs, [[0, "#FFFFFF"], [1, "#E4DACB"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 }), "fill-rule": "evenodd" }, svg);
+    for (let i = 0; i < 18; i++) { const a = Math.PI + (i + 0.5) / 18 * Math.PI, x = 200 + Math.cos(a) * 152, y = 330 + Math.sin(a) * 196, h = 14 + r() * 26; S("path", { d: `M${x - 6} ${y} L${x + 6} ${y} L${x} ${y + h} Z`, fill: "#EDE5D8" }, svg); }
     [[52, 360], [348, 380], [60, 520], [340, 540], [80, 250], [320, 240]].forEach(([x, y]) => { for (let k = 0; k < 6; k++) flower(svg, x + (r() - 0.5) * 34, y + (r() - 0.5) * 50, 1 + r() * 0.5, r); });
     S("ellipse", { cx: 200, cy: 640, rx: 260, ry: 60, fill: "#FFFFFF" }, svg);
-    const stone = grad(defs, [[0, "#C7CBE2"], [1, "#9EA3C3"]]);
+    const stone = grad(defs, [[0, "#D6CEC2"], [1, "#A99D8D"]]);
     S("path", { d: "M92 520 C92 500 308 500 308 520 L296 560 C296 580 104 580 104 560 Z", fill: stone }, svg);
     S("path", { d: "M300 520 L352 512 C362 512 362 528 352 530 L298 540 Z", fill: stone }, svg);
-    S("ellipse", { cx: 200, cy: 518, rx: 108, ry: 20, fill: "#D6D9EC" }, svg);
-    for (let k = 0; k < 14; k++) { const a = (k / 14) * Math.PI * 2, x = 200 + Math.cos(a) * 112, y = 568 + Math.sin(a) * 10; S("ellipse", { cx: x, cy: y, rx: 9, ry: 13, fill: k % 2 ? "#F7C3D1" : "#F2A1B9", transform: `rotate(${Math.cos(a) * 30} ${x} ${y})` }, svg); }
-    S("path", { d: "M158 518 V440 C158 384 242 384 242 440 V518 Z", fill: grad(defs, [[0, "#E2E4F1"], [1, "#AEB3CF"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 }) }, svg);
+    S("ellipse", { cx: 200, cy: 518, rx: 108, ry: 20, fill: "#E3DBCF" }, svg);
+    for (let k = 0; k < 14; k++) { const a = (k / 14) * Math.PI * 2, x = 200 + Math.cos(a) * 112, y = 568 + Math.sin(a) * 10; S("ellipse", { cx: x, cy: y, rx: 9, ry: 13, fill: k % 2 ? "#ECD3CD" : "#D8ACAE", transform: `rotate(${Math.cos(a) * 30} ${x} ${y})` }, svg); }
+    S("path", { d: "M158 518 V440 C158 384 242 384 242 440 V518 Z", fill: grad(defs, [[0, "#E9E3D9"], [1, "#B3A797"]], false, { x1: 0, y1: 0, x2: 1, y2: 0 }) }, svg);
     [432, 442, 452].forEach(y => S("path", { d: `M168 ${y} Q200 ${y - 4} 232 ${y}`, stroke: "#FFFFFF", "stroke-width": 3, fill: "none", "stroke-linecap": "round" }, svg));
     S("circle", { cx: 200, cy: 442, r: 4.5, fill: "#C8102E" }, svg);
-    for (let t = 0; t <= 1.001; t += 1 / 16) S("circle", { cx: 160 + 80 * t, cy: 470 + Math.sin(Math.PI * t) * 26, r: 5, fill: Math.round(t * 16) % 2 ? "#FFFFFF" : "#F2A1B9" }, svg);
+    for (let t = 0; t <= 1.001; t += 1 / 16) S("circle", { cx: 160 + 80 * t, cy: 470 + Math.sin(Math.PI * t) * 26, r: 5, fill: Math.round(t * 16) % 2 ? "#FFFFFF" : "#D8ACAE" }, svg);
     const st = S("g", { class: "stream" }, svg);
     S("path", { d: "M214 262 C212 320 204 360 202 398", stroke: "#A9D8F2", "stroke-width": 6, fill: "none", "stroke-linecap": "round" }, st);
     S("path", { d: "M214 262 C212 320 204 360 202 398", stroke: "#EAF6FD", "stroke-width": 2, fill: "none", "stroke-linecap": "round" }, st);
@@ -561,11 +560,12 @@ form.rsvp .choice label { flex: 1; display: flex; align-items: center; gap: 0.4r
   }
 
   /* Emblems for the ceremony medallions */
+  const G = `fill="none" stroke="#9A7A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"`;
   const EMB = {
-    bhaat: `<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="66" rx="30" ry="7" fill="#E7C77E" stroke="#9C7631"/><rect x="18" y="40" width="22" height="22" rx="2" fill="#E8925A"/><rect x="27" y="40" width="4" height="22" fill="#F3D98F"/><rect x="42" y="46" width="20" height="16" rx="2" fill="#D9577F"/><rect x="50" y="46" width="4" height="16" fill="#F3D98F"/><path d="M30 28c-4-8 8-10 10-2c2-8 14-6 10 2c-3 6-10 10-10 12c0-2-7-6-10-12z" fill="#F7C3D1" stroke="#B9506F" stroke-width="1"/></svg>`,
-    sangeet: `<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="30" width="52" height="26" rx="12" fill="#B9A7E3" stroke="#6E5AA6"/><ellipse cx="14" cy="43" rx="5" ry="13" fill="#F3E3C0" stroke="#9C7631"/><ellipse cx="66" cy="43" rx="5" ry="13" fill="#F3E3C0" stroke="#9C7631"/><path d="M24 31l6 24M36 31l6 24M48 31l6 24" stroke="#F3E3C0" stroke-width="1.5"/><g fill="#C9A24A"><circle cx="20" cy="66" r="3"/><circle cx="28" cy="68" r="3"/><circle cx="36" cy="69" r="3"/><circle cx="44" cy="69" r="3"/><circle cx="52" cy="68" r="3"/><circle cx="60" cy="66" r="3"/></g><path d="M58 14l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#E7B84A"/></svg>`,
-    haldi: `<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="44" rx="30" ry="8" fill="#C9A24A"/><path d="M10 44c0 16 14 24 30 24s30-8 30-24z" fill="#D7B05A" stroke="#9C7631"/><ellipse cx="40" cy="44" rx="25" ry="5.5" fill="#EFC23A"/><g transform="translate(40 26)"><circle r="10" fill="#F0A23A"/><circle r="6" fill="#E88A2A"/><circle r="3" fill="#C96A1A"/></g><g transform="translate(22 32)"><circle r="6" fill="#FFF3D2"/><circle r="2.5" fill="#EFC23A"/></g><g transform="translate(58 32)"><circle r="6" fill="#FFF3D2"/><circle r="2.5" fill="#EFC23A"/></g></svg>`,
-    wedding: `<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M12 30 Q40 6 68 30 Z" fill="#E59AAE" stroke="#9C7631"/><rect x="14" y="30" width="6" height="38" fill="#E7C77E"/><rect x="60" y="30" width="6" height="38" fill="#E7C77E"/><g fill="#F0A23A"><circle cx="24" cy="32" r="2.5"/><circle cx="32" cy="33" r="2.5"/><circle cx="40" cy="33.5" r="2.5"/><circle cx="48" cy="33" r="2.5"/><circle cx="56" cy="32" r="2.5"/></g><path d="M32 68h16l-3-8h-10z" fill="#B96B4B"/><path d="M40 44c6 6 6 12 0 16c-6-4-6-10 0-16z" fill="#F2913A"/><path d="M40 50c3 3 3 7 0 9c-3-2-3-6 0-9z" fill="#FCE08A"/></svg>`
+    bhaat: `<svg viewBox="0 0 80 80" aria-hidden="true"><g ${G}><path d="M28 34h24M30 34c-10 6-12 22 0 30h20c12-8 10-24 0-30"/><path d="M33 64l-3 6h20l-3-6"/><path d="M40 34v-6"/><ellipse cx="40" cy="22" rx="7" ry="8"/><path d="M33 30c-6-2-10 0-12 4M47 30c6-2 10 0 12 4M35 31c-3-5-7-6-10-6M45 31c3-5 7-6 10-6"/><path d="M34 48h12M40 43v10"/></g></svg>`,
+    sangeet: `<svg viewBox="0 0 80 80" aria-hidden="true"><g ${G}><rect x="16" y="28" width="48" height="24" rx="12"/><ellipse cx="16" cy="40" rx="4" ry="12"/><ellipse cx="64" cy="40" rx="4" ry="12"/><path d="M26 29l6 22M38 29l6 22M50 29l6 22"/><path d="M18 62q22 10 44 0"/><circle cx="24" cy="65" r="2"/><circle cx="32" cy="67.5" r="2"/><circle cx="40" cy="68" r="2"/><circle cx="48" cy="67.5" r="2"/><circle cx="56" cy="65" r="2"/></g></svg>`,
+    haldi: `<svg viewBox="0 0 80 80" aria-hidden="true"><g ${G}><path d="M12 44h56c0 14-12 22-28 22S12 58 12 44z"/><path d="M18 44c4-4 40-4 44 0"/><path d="M32 66l-2 6h20l-2-6"/><circle cx="40" cy="26" r="4"/><path d="M40 22c-2-6 2-10 0-12M36 27c-6-1-9 3-12 1M44 27c6-1 9 3 12 1M37 30c-4 4-4 8-7 9M43 30c4 4 4 8 7 9"/></g></svg>`,
+    wedding: `<svg viewBox="0 0 80 80" aria-hidden="true"><g ${G}><path d="M12 30q28-26 56 0"/><path d="M12 30h56M16 30v40M64 30v40M12 70h56"/><path d="M40 4v6"/><path d="M22 34q3 4 6 0q3 4 6 0q3 4 6 0q3 4 6 0q3 4 6 0q3 4 6 0"/><path d="M32 70l3-8h10l3 8"/><path d="M40 46c5 5 5 10 0 14c-5-4-5-9 0-14z"/></g></svg>`
   };
 
   /* ---------------- Ceremony screens ---------------- */
